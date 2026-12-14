@@ -18,3 +18,7 @@ data remove storage get_sacked:storage temp
 
 scoreboard players reset @s get_sacked.throw
 advancement revoke @s only get_sacked:update_trinket_pouch
+
+tag @s add get_sacked.wields_pouch
+execute unless items entity @s get_sacked:equippable minecraft:yellow_bundle[minecraft:custom_data~{get_sacked:{id:trinket_pouch}}] run tag @s remove get_sacked.wields_pouch
+function #get_sacked:on_pouch_update

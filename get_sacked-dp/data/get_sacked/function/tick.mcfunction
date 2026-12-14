@@ -1,1 +1,2 @@
 execute as @a[scores={get_sacked.throw=1..}] run function get_sacked:advancement
+execute as @a[tag=get_sacked.wields_pouch] unless items entity @s player.cursor minecraft:yellow_bundle[minecraft:custom_data~{get_sacked:{equipped:1b,id:trinket_pouch}}] unless items entity @s get_sacked:equippable minecraft:yellow_bundle[minecraft:custom_data~{get_sacked:{equipped:1b,id:trinket_pouch}}] run function get_sacked:advancement
