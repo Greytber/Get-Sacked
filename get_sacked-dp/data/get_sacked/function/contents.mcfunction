@@ -10,5 +10,5 @@ function get_sacked:group/start
 
 execute if score #valid get_sacked.dummy matches 1 if items entity @s contents *[minecraft:custom_data~{get_sacked:{equipped:true}}] run data modify storage get_sacked:storage temp.effects.list append from storage get_sacked:storage temp.macro_input.item.components."minecraft:custom_data".get_sacked.trinket.effects
 
-data modify storage get_sacked:storage temp.macro_input.slot set compute default integer {type:"minecraft:add",inputs:[{type:"minecraft:storage",storage:"get_sacked:storage",path:"temp.macro_input.slot"},1]}
-function get_sacked:group/loop with storage get_sacked:storage temp.macro_input
+execute if score #valid get_sacked.dummy matches 1 run data modify storage get_sacked:storage temp.macro_input.slot set compute default integer {type:"minecraft:add",inputs:[{type:"minecraft:storage",storage:"get_sacked:storage",path:"temp.macro_input.slot"},1]}
+function get_sacked:contents with storage get_sacked:storage temp.macro_input
