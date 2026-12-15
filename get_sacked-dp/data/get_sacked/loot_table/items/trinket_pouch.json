@@ -38,7 +38,8 @@
                 "minecraft:tooltip_display": {
                   "hidden_components": [
                     "minecraft:bundle_contents"
-                  ]
+                  ],
+                  "split_lines": false
                 }
               }
             }
